@@ -776,6 +776,13 @@
         height: 250px;
       }
     }
+    .tap-case { margin-top: 24px; }
+    .tap-case p { max-width: 68ch; }
+    .tap-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin-top: 20px; }
+    .tap-pair figure { margin: 0; }
+    .tap-pair img { display: block; width: 100%; height: auto; border-radius: 12px; }
+    .tap-pair figcaption { margin-top: 8px; color: var(--muted); }
+    @media (max-width: 640px) { .tap-pair { grid-template-columns: 1fr; } }
   </style>
 </head>
 
@@ -834,9 +841,7 @@
       </h1>
 
       <p class="lead">
-        Sonsie Carpentry combines 20+ years of practical renovation
-        experience with honest planning, quality workmanship and clear
-        communication — from the first decision to the finished result.
+        I’m Dan Sonsie, a Healesville carpenter with more than 20 years in residential carpentry. These days I spend most of my time renovating Yarra Valley homes. When you call about a job, you speak to me.
       </p>
 
       <div class="buttons">
@@ -861,7 +866,7 @@
 
         <div class="proof-item">
           <strong>20+ years</strong>
-          <span>Renovation carpentry experience</span>
+          <span>Residential carpentry experience</span>
         </div>
 
         <div class="proof-item">
@@ -981,6 +986,15 @@
 
       </div>
 
+      <article class="card tap-case" aria-labelledby="tap-wall-title">
+        <h3 id="tap-wall-title">What we found behind the shower taps</h3>
+        <p>These photos show the same tap wall. The tiles were still on when I took the first photo. Once I took the lining off, I found termite damage through the framing. I had to rebuild the damaged frame before I could get back to the bathroom renovation.</p>
+        <div class="tap-pair">
+            <figure><img src="tap-wall-before.jpg" alt="Original tiled shower with the taps on the right-hand wall" width="840" height="1120" loading="lazy"><figcaption>1. Tap wall before the lining came off.</figcaption></figure>
+            <figure><img src="tap-wall-exposed.jpg" alt="Same tap wall opened up, showing the damaged timber framing and exposed plumbing" width="840" height="1120" loading="lazy"><figcaption>2. Same wall with the framing exposed.</figcaption></figure>
+        </div>
+      </article>
+
     </div>
   </section>
 
@@ -998,9 +1012,7 @@
         </h2>
 
         <p class="lead">
-          The business is being positioned around higher-trust renovation
-          work, complex problem-solving and paid decision support —
-          not low-value general handyman work.
+          If you’re opening up a bathroom, repairing a deck or working out what to tackle first, I can help you plan the job and talk through what we might find along the way.
         </p>
 
       </div>
@@ -1335,19 +1347,17 @@
         <div>
 
           <span class="eyebrow">
-            Experience With a Bigger Purpose
+            About Dan Sonsie
           </span>
 
           <h2>
-            Built from real renovation work in the Yarra Valley.
+            What going back taught me
           </h2>
 
           <p class="lead">
-            Daniel Sonsie is the director of Sonsie Carpentry and founder
-            of Carpenters for Housing Reform Victoria. The reform work is
-            informed by real projects where hidden rot, failed wet areas,
-            termite damage, unsafe services and unclear responsibility can
-            turn a small job into a much larger renovation problem.
+            I did my four-year apprenticeship with Chris Overend at Overend Constructions. We worked on architectural homes, big extensions and renovations. I spent about seven years there all up. Some of the best lessons came when I went back to do warranty work.</p>
+          <p>I remember the little rollers under those big sliding doors. The doors ran beautifully when they went in. A few years on, you could feel what the weight had done to the rollers. I’ve spent most of the past 15 years doing renovations, and I still think about those return visits when I’m working on a house.</p>
+          <p>I’m the director of Sonsie Carpentry and the founder of Carpenters for Housing Reform Victoria. Finding damage that changes the scope of a job is one reason I started the reform work.
           </p>
 
           <div class="buttons">
